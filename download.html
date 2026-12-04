@@ -28,11 +28,11 @@
       </div>
       <div class="info">
         <svg class="platform-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></svg>
-        <div class="pills"><span class="pill gold">Android</span><span class="pill" id="android-version">테스트 버전 준비 중</span></div>
+        <div class="pills"><span class="pill gold">Android</span><span class="pill" id="android-version">1.36-mobile-test2</span></div>
         <h2>Android 다운로드</h2>
         <p>스마트폰과 태블릿용 APK. 모바일 조작 및 내장 업데이트 테스트 버전입니다.</p>
-        <a class="pcy-download-button" id="android-download" aria-disabled="true" role="link">Android 다운로드 · APK</a>
-        <p class="meta" id="android-status" aria-live="polite">APK 등록 후 다운로드할 수 있습니다.</p>
+        <a class="pcy-download-button" id="android-download" href="https://github.com/cy3956-glitch/little-mage/releases/download/v1.36/LittleMage_Android_13602.apk">Android 다운로드 · APK</a>
+        <p class="meta" id="android-status" aria-live="polite">APK 807.7 MB · 공식 테스트 배포</p>
       </div>
     </section>
     <h2 class="section-title">Windows 설치 및 실행 방법</h2>
@@ -43,7 +43,7 @@
     </section>
     <h2 class="section-title">Android 설치 및 실행 방법</h2>
     <section class="steps" aria-label="Android 설치 단계">
-      <div class="step"><div class="num">1</div><strong>공식 APK 다운로드</strong><p>Android 버튼에서 APK를 받습니다. 현재는 테스트 배포 준비 중입니다.</p></div>
+      <div class="step"><div class="num">1</div><strong>공식 APK 다운로드</strong><p>Android 버튼에서 APK를 받습니다. 현재 테스트 APK를 다운로드할 수 있습니다.</p></div>
       <div class="step"><div class="num">2</div><strong>설치 확인</strong><p>Android가 설치 허용을 요청할 수 있습니다. 공식 배포 파일인지 확인하고 진행하세요.</p></div>
       <div class="step"><div class="num">3</div><strong>게임 실행</strong><p>꼬마법사 아이콘으로 실행합니다. 내장 업데이트 지원 버전은 최신 버전 확인 후 설치 승인을 안내합니다.</p></div>
     </section>
@@ -71,8 +71,8 @@ fetch('updates/android_latest.json?t='+Date.now(),{cache:'no-store'})
  const a=document.getElementById('android-download');
  a.href=u.href;a.removeAttribute('aria-disabled');
  document.getElementById('android-version').textContent=m.version_name;
- document.getElementById('android-status').textContent='APK '+(m.size/1048576).toFixed(1)+' MB · 공식 테스트 배포';
-}).catch(()=>{document.getElementById('android-status').textContent='APK 등록 후 다운로드할 수 있습니다.';});
+ document.getElementById('android-status').textContent='APK '+(m.size/1000000).toFixed(1)+' MB · 공식 테스트 배포';
+}).catch(()=>{console.warn('Android manifest unavailable; using published APK link.');});
 </script>
 </body>
 </html>
