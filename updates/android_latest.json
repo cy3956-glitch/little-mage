@@ -1,14 +1,9 @@
 {
-  "schema": 1,
-  "package": "com.pcystudio.littlemage.test",
-  "version_code": 13602,
-  "version_name": "1.36-mobile-test2",
-  "url": "https://github.com/cy3956-glitch/little-mage/releases/download/v1.36/LittleMage_Android_13602.apk",
-  "size": 807706798,
-  "sha256": "5d8ea685387a62ae279b43ea747ebc50b78d0eb5b22307f31585764db571e555",
-  "notes": [
-    "Android 최초 테스트 배포",
-    "터치 조이스틱 및 채팅 지원",
-    "내장 업데이트 기능 테스트"
-  ]
+    "schema":  1,
+    "package":  "com.pcystudio.littlemage",
+    "version_code":  13800,
+    "version_name":  "1.38",
+    "size":  793209935,
+    "sha256":  "fd6b3d00f9f9336752468ccaf760b44a144b6f0624ec15c7a2d718033bff93ea",
+    "url":  "https://github.com/cy3956-glitch/little-mage/releases/download/v1.38/LittleMage_Android_13800.apk"
 }
