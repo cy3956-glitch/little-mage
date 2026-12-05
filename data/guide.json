@@ -15,17 +15,17 @@
       "set": "이슬왕관 근위대",
       "effects": {
         "2": {
-          "mana": 60.0,
-          "cooldown": 6.0
+          "mana": 60,
+          "cooldown": 6
         },
         "3": {
-          "health": 100.0,
-          "damage": 15.0
+          "health": 100,
+          "damage": 15
         },
         "5": {
-          "damage": 23.0,
-          "radius": 20.0,
-          "mana_kill": 2.0
+          "damage": 23,
+          "radius": 20,
+          "mana_kill": 2
         }
       },
       "role": "마나 유지와 처치 시 마나 회복",
@@ -125,17 +125,17 @@
       "set": "달그늘 포자술사",
       "effects": {
         "2": {
-          "mana": 50.0,
-          "cooldown": 10.0
+          "mana": 50,
+          "cooldown": 10
         },
         "3": {
-          "health": 100.0,
-          "damage": 15.0
+          "health": 100,
+          "damage": 15
         },
         "5": {
-          "damage": 23.0,
-          "radius": 20.0,
-          "cast_speed": 5.0
+          "damage": 23,
+          "radius": 20,
+          "cast_speed": 5
         }
       },
       "role": "쿨타임과 시전 시간 단축",
@@ -235,17 +235,17 @@
       "set": "고대 성채 수호자",
       "effects": {
         "2": {
-          "mana": 50.0,
-          "cooldown": 8.0
+          "mana": 50,
+          "cooldown": 8
         },
         "3": {
-          "health": 140.0,
-          "damage": 15.0
+          "health": 140,
+          "damage": 15
         },
         "5": {
-          "damage": 23.0,
-          "radius": 20.0,
-          "defense": 10.0
+          "damage": 23,
+          "radius": 20,
+          "defense": 10
         }
       },
       "role": "체력과 방어력 중심의 생존",
@@ -345,17 +345,17 @@
       "set": "천둥 수정 현자",
       "effects": {
         "2": {
-          "mana": 50.0,
-          "cooldown": 8.0
+          "mana": 50,
+          "cooldown": 8
         },
         "3": {
-          "health": 100.0,
-          "damage": 15.0
+          "health": 100,
+          "damage": 15
         },
         "5": {
-          "damage": 23.0,
-          "radius": 26.0,
-          "cast_speed": 5.0
+          "damage": 23,
+          "radius": 26,
+          "cast_speed": 5
         }
       },
       "role": "빠른 시전과 넓은 공격 범위",
@@ -455,16 +455,16 @@
       "set": "잿불 용광로 군주",
       "effects": {
         "2": {
-          "mana": 50.0,
-          "cooldown": 8.0
+          "mana": 50,
+          "cooldown": 8
         },
         "3": {
-          "health": 100.0,
-          "damage": 16.0
+          "health": 100,
+          "damage": 16
         },
         "5": {
-          "damage": 25.0,
-          "radius": 25.0
+          "damage": 25,
+          "radius": 25
         }
       },
       "role": "높은 피해량과 넓은 폭발 범위",
@@ -557,62 +557,332 @@
       {
         "from": 0,
         "to": 1,
-        "chance": 1.0,
-        "failure": "장비와 강화 수치 유지"
+        "success": 0.95,
+        "keep": 0.05,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.95,
+        "failure": "유지 5% · 하락 0% · 파괴 0%"
       },
       {
         "from": 1,
         "to": 2,
-        "chance": 1.0,
-        "failure": "장비와 강화 수치 유지"
+        "success": 0.85,
+        "keep": 0.15,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.85,
+        "failure": "유지 15% · 하락 0% · 파괴 0%"
       },
       {
         "from": 2,
         "to": 3,
-        "chance": 1.0,
-        "failure": "장비와 강화 수치 유지"
+        "success": 0.75,
+        "keep": 0.25,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.75,
+        "failure": "유지 25% · 하락 0% · 파괴 0%"
       },
       {
         "from": 3,
         "to": 4,
-        "chance": 0.8,
-        "failure": "장비와 강화 수치 유지"
+        "success": 0.65,
+        "keep": 0.35,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.65,
+        "failure": "유지 35% · 하락 0% · 파괴 0%"
       },
       {
         "from": 4,
         "to": 5,
-        "chance": 0.65,
-        "failure": "장비와 강화 수치 유지"
+        "success": 0.5,
+        "keep": 0.5,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.5,
+        "failure": "유지 50% · 하락 0% · 파괴 0%"
       },
       {
         "from": 5,
         "to": 6,
-        "chance": 0.5,
-        "failure": "장비와 강화 수치 유지"
+        "success": 0.4,
+        "keep": 0.6,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.4,
+        "failure": "유지 60% · 하락 0% · 파괴 0%"
       },
       {
         "from": 6,
         "to": 7,
-        "chance": 0.35,
-        "failure": "장비 파괴"
+        "success": 0.38,
+        "keep": 0.62,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.38,
+        "failure": "유지 62% · 하락 0% · 파괴 0%"
       },
       {
         "from": 7,
         "to": 8,
-        "chance": 0.25,
-        "failure": "장비 파괴"
+        "success": 0.35,
+        "keep": 0.65,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.35,
+        "failure": "유지 65% · 하락 0% · 파괴 0%"
       },
       {
         "from": 8,
         "to": 9,
-        "chance": 0.15,
-        "failure": "장비 파괴"
+        "success": 0.32,
+        "keep": 0.68,
+        "slip": 0,
+        "destroy": 0,
+        "protection": 0,
+        "chance": 0.32,
+        "failure": "유지 68% · 하락 0% · 파괴 0%"
       },
       {
         "from": 9,
         "to": 10,
+        "success": 0.25,
+        "keep": 0.65,
+        "slip": 0.1,
+        "destroy": 0,
+        "protection": 1,
+        "chance": 0.25,
+        "failure": "유지 65% · 하락 10% · 파괴 0%"
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "success": 0.24,
+        "keep": 0.66,
+        "slip": 0.1,
+        "destroy": 0,
+        "protection": 1,
+        "chance": 0.24,
+        "failure": "유지 66% · 하락 10% · 파괴 0%"
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "success": 0.23,
+        "keep": 0.67,
+        "slip": 0.1,
+        "destroy": 0,
+        "protection": 1,
+        "chance": 0.23,
+        "failure": "유지 67% · 하락 10% · 파괴 0%"
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "success": 0.22,
+        "keep": 0.63,
+        "slip": 0.15,
+        "destroy": 0,
+        "protection": 2,
+        "chance": 0.22,
+        "failure": "유지 63% · 하락 15% · 파괴 0%"
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "success": 0.2,
+        "keep": 0.65,
+        "slip": 0.15,
+        "destroy": 0,
+        "protection": 2,
+        "chance": 0.2,
+        "failure": "유지 65% · 하락 15% · 파괴 0%"
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "success": 0.18,
+        "keep": 0.61,
+        "slip": 0.2,
+        "destroy": 0.01,
+        "protection": 3,
+        "chance": 0.18,
+        "failure": "유지 61% · 하락 20% · 파괴 1%"
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "success": 0.17,
+        "keep": 0.62,
+        "slip": 0.2,
+        "destroy": 0.01,
+        "protection": 3,
+        "chance": 0.17,
+        "failure": "유지 62% · 하락 20% · 파괴 1%"
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "success": 0.16,
+        "keep": 0.63,
+        "slip": 0.2,
+        "destroy": 0.01,
+        "protection": 3,
+        "chance": 0.16,
+        "failure": "유지 63% · 하락 20% · 파괴 1%"
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "success": 0.15,
+        "keep": 0.58,
+        "slip": 0.25,
+        "destroy": 0.02,
+        "protection": 4,
+        "chance": 0.15,
+        "failure": "유지 58% · 하락 25% · 파괴 2%"
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "success": 0.14,
+        "keep": 0.59,
+        "slip": 0.25,
+        "destroy": 0.02,
+        "protection": 4,
+        "chance": 0.14,
+        "failure": "유지 59% · 하락 25% · 파괴 2%"
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "success": 0.13,
+        "keep": 0.6,
+        "slip": 0.25,
+        "destroy": 0.02,
+        "protection": 4,
+        "chance": 0.13,
+        "failure": "유지 60% · 하락 25% · 파괴 2%"
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "success": 0.128,
+        "keep": 0.542,
+        "slip": 0.3,
+        "destroy": 0.03,
+        "protection": 5,
+        "chance": 0.128,
+        "failure": "유지 54.2% · 하락 30% · 파괴 3%"
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "success": 0.125,
+        "keep": 0.545,
+        "slip": 0.3,
+        "destroy": 0.03,
+        "protection": 5,
+        "chance": 0.125,
+        "failure": "유지 54.5% · 하락 30% · 파괴 3%"
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "success": 0.122,
+        "keep": 0.548,
+        "slip": 0.3,
+        "destroy": 0.03,
+        "protection": 5,
+        "chance": 0.122,
+        "failure": "유지 54.8% · 하락 30% · 파괴 3%"
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "success": 0.12,
+        "keep": 0.48,
+        "slip": 0.35,
+        "destroy": 0.05,
+        "protection": 6,
+        "chance": 0.12,
+        "failure": "유지 48% · 하락 35% · 파괴 5%"
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "success": 0.11800000000000001,
+        "keep": 0.482,
+        "slip": 0.35,
+        "destroy": 0.05,
+        "protection": 6,
+        "chance": 0.11800000000000001,
+        "failure": "유지 48.2% · 하락 35% · 파괴 5%"
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "success": 0.115,
+        "keep": 0.485,
+        "slip": 0.35,
+        "destroy": 0.05,
+        "protection": 6,
+        "chance": 0.115,
+        "failure": "유지 48.5% · 하락 35% · 파괴 5%"
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "success": 0.11199999999999999,
+        "keep": 0.418,
+        "slip": 0.4,
+        "destroy": 0.07,
+        "protection": 8,
+        "chance": 0.11199999999999999,
+        "failure": "유지 41.8% · 하락 40% · 파괴 7%"
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "success": 0.11,
+        "keep": 0.42,
+        "slip": 0.4,
+        "destroy": 0.07,
+        "protection": 8,
+        "chance": 0.11,
+        "failure": "유지 42% · 하락 40% · 파괴 7%"
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "success": 0.105,
+        "keep": 0.425,
+        "slip": 0.4,
+        "destroy": 0.07,
+        "protection": 8,
+        "chance": 0.105,
+        "failure": "유지 42.5% · 하락 40% · 파괴 7%"
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "success": 0.1,
+        "keep": 0.35,
+        "slip": 0.45,
+        "destroy": 0.1,
+        "protection": 10,
         "chance": 0.1,
-        "failure": "장비 파괴"
+        "failure": "유지 35% · 하락 45% · 파괴 10%"
       }
     ],
     "notes": [
