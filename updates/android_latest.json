@@ -1,9 +1,9 @@
 {
-    "schema":  1,
-    "package":  "com.pcystudio.littlemage",
-    "version_code":  13800,
-    "version_name":  "1.38",
-    "size":  793209935,
-    "sha256":  "fd6b3d00f9f9336752468ccaf760b44a144b6f0624ec15c7a2d718033bff93ea",
-    "url":  "https://github.com/cy3956-glitch/little-mage/releases/download/v1.38/LittleMage_Android_13800.apk"
+    "schema": 1,
+    "package": "com.pcystudio.littlemage",
+    "version_code": 13802,
+    "version_name": "1.38.2",
+    "size": 793210331,
+    "sha256": "3640dbb81a590b7a369f0460e138f394b8e046c373e4c44b8222d01797dc1cad",
+    "url": "https://github.com/cy3956-glitch/little-mage/releases/download/v1.38.2/LittleMage_Android_13802.apk"
 }
