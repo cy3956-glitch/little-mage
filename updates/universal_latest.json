@@ -1,13 +1,11 @@
 {
-    "format":  "PCYFULL2",
-    "version":  "1.38",
-    "full":  {
-                 "url":  "https://github.com/cy3956-glitch/little-mage/releases/download/v1.38/Mage_Full_v1.38.zip",
-                 "sha256":  "a254db38afc89918f7199363e25e633df1b9c639639eb39d74f1fd2b72f433ac",
-                 "pck_sha256":  "fd1b4457feb5947e3dea85f4739602f75c17ee0232bd0602ea22a9de45f824bf",
-                 "exe_sha256":  "f09dd1896d3e115e7df448ae07732e8c7685e63ef00ff8f43270efa7c27dbd06"
-             },
-    "deltas":  [
-
-               ]
+    "format": "PCYFULL2",
+    "version": "1.40",
+    "full": {
+        "url": "https://github.com/cy3956-glitch/little-mage/releases/download/v1.40/Mage_Full_v1.40.zip",
+        "sha256": "d6469e11d70246cc2414665395999188305c9a24ed305c431513347c5d68f08a",
+        "pck_sha256": "b3c12f613da6b0fddafaead07539db87d0e010ffc126aec0e142eca35ab4300e",
+        "exe_sha256": "3fec03765efae71bb7138ab41e68de736fa6fd49b6489d8a61528b03ed7dcfbb"
+    },
+    "deltas": []
 }
